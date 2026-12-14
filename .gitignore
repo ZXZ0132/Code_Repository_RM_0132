@@ -1,0 +1,28 @@
+# ===== IDE / 编辑器 =====
+.vs/
+.vscode/
+.idea/
+*.uvguix.*
+*~
+
+# ===== 构建产物（万一有人在这编译）=====
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sct
+*.iex
+*.i
+*.__i
+
+# ===== 操作系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store
