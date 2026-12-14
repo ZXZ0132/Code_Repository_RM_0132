@@ -35,6 +35,6 @@ uint8_t Remote_IsOnline_c(void){
     Remote.s1 = 0;
     Remote.s2 = 0;
     }
-    
+    /*123*/
     return Remote.online_status;
 }
