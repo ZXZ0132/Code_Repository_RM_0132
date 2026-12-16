@@ -7,7 +7,15 @@ void Motor_Decode_c(uint32_t StdId, uint8_t data[8]) {
 	Motor[i].rpm = (int16_t)((uint16_t)data[2] << 8 | (int16_t)data[3]);
 	Motor[i].current = (int16_t)((uint16_t)data[4] << 8 | (int16_t)data[5]);
 	Motor[i].temp = (uint8_t)data[6];
-	Motor[i].id = i;
+}
+void Motor_InitAll_c(void){
+	for(int i = 0; i < 4; i++){
+		Motor[i].angle = 0;
+		Motor[i].rpm = 0;
+		Motor[i].current = 0;
+		Motor[i].temp = 0;
+		Motor[i].id = 0x201 + i;
+	}
 }
 void Motor_SendCurrent_c(CAN_HandleTypeDef *hcan, const int16_t current[4], uint32_t StdId) {
 	uint8_t tx[8];
